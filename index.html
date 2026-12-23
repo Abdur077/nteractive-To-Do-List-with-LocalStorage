@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TaskFlow | To-Do List</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header class="header">
+      <p class="eyebrow">YOUR PERSONAL PRODUCTIVITY SPACE</p>
+      <h1>Task<span>Flow</span></h1>
+      <p class="subtitle">Make a plan. Take a step. Get it done.</p>
+    </header>
+
+    <section class="task-panel" aria-label="Task manager">
+      <form id="task-form" class="task-form">
+        <label class="sr-only" for="task-input">New task</label>
+        <input id="task-input" type="text" placeholder="What needs to get done?" maxlength="120" autocomplete="off" required>
+        <button type="submit">Add task <span aria-hidden="true">+</span></button>
+      </form>
+
+      <div class="toolbar">
+        <p id="task-summary">0 tasks left</p>
+        <button id="clear-completed" class="text-button" type="button">Clear completed</button>
+      </div>
+
+      <ul id="task-list" class="task-list" aria-live="polite"></ul>
+      <p id="empty-state" class="empty-state">✨ Your list is clear. Add a task to get started!</p>
+    </section>
+    <footer>Small steps lead to big progress.</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
